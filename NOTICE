@@ -1,0 +1,21 @@
+redis-clone
+Copyright 2026 mohidev-tech
+
+This product includes software developed at mohidev-tech (https://github.com/mohidev-tech).
+
+------------------------------------------------------------------------
+Third-party software
+------------------------------------------------------------------------
+
+* Netty                     Apache License 2.0    https://netty.io/
+* SLF4J                     MIT License           https://www.slf4j.org/
+* Logback                   EPL 1.0 / LGPL 2.1    https://logback.qos.ch/
+* Project Lombok            MIT License
+* JUnit Jupiter             EPL 2.0               https://junit.org/junit5/
+
+This project re-implements the RESP2 wire protocol and a subset of Redis
+commands. It does NOT include or modify any source code from
+Redis or Redis Ltd. RESP is a published protocol specification.
+
+Base image:
+* eclipse-temurin:21-jre-alpine
